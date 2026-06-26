@@ -150,6 +150,7 @@ Quick links using `software-development/code-review` as example:
 |-------|-------------|-----------|
 | [Code Translation](skills/productivity/claude/code-translation/) | Translate code between programming languages while preserving logic and idioms | All |
 | [Regex Builder](skills/productivity/claude/regex-builder/) | Build, explain, and test regular expressions with detailed breakdowns | All |
+| [linkedin](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin) | Fetch LinkedIn profiles, search people and companies, send messages, manage connections, create posts, react, comment, and run custom LinkedIn workflows from Claude Code, Codex, Cursor, and Windsurf. | All |
 | [Performance Optimization](skills/productivity/claude/performance-optimization/) | Profile and optimize code for speed, memory, and resource efficiency | All |
 
 ## Language Specific
